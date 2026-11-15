@@ -12,7 +12,7 @@ RUN curl -o /opt/spark/jars/iceberg-spark-runtime-3.5_2.12-1.5.2.jar \
         https://repo1.maven.org/maven2/com/amazonaws/aws-java-sdk-bundle/1.12.262/aws-java-sdk-bundle-1.12.262.jar && \
     curl -L -o /opt/spark/jars/postgresql-42.7.3.jar \
         https://jdbc.postgresql.org/download/postgresql-42.7.3.jar && \
-    pip install jupyterlab pyspark==3.5.1 boto3
+    pip install jupyterlab pyspark==3.5.1 boto3 mlflow seaborn matplotlib pandas numpy
 
 EXPOSE 8888
 
